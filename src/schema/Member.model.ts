@@ -1,5 +1,16 @@
 import mongoose, { Schema } from "mongoose";
-import { MemberStatus, MemberType } from "../libs/enums/member.enum";
+
+enum MemberType {
+  USER = "USER",
+  RESTAURANT = "RESTAURANT",
+  ADMIN = "ADMIN",
+}
+
+enum MemberStatus {
+  ACTIVE = "ACTIVE",
+  BLOCKED = "BLOCKED",
+  DELETED = "DELETED",
+}
 
 const memberSchema = new Schema(
   {

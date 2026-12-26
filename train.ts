@@ -1,17 +1,28 @@
 // MITASK
+/*  Project STANDARTS
+  - Logging standarts
+  - Naming standarts 
+     function,method, variable => CAMEL case  go Home
+     class => PASCAL                          MemberService
+     folder => KEBAB
+     css => SNAKE caselar ishlatamiz.         button_style
+  
+  - Error handling    
+*/
+
 // TASK N:
 
 // Shunday function yozing, u string qabul qilsin va string palindrom yani togri oqilganda ham, orqasidan oqilganda ham bir hil oqiladigan soz ekanligini aniqlab boolean qiymat qaytarsin.
 
 // MASALAN: palindromCheck("dad") return true;  palindromCheck("son") return false;
 
-function palindromCheck(str: string): boolean {
-  const reversed = str.split("").reverse().join("");
-  return str === reversed;
-}
+// function palindromCheck(str: string): boolean {
+//   const reversed = str.split("").reverse().join("");
+//   return str === reversed;
+// }
 
-console.log(palindromCheck("dad")); // true
-console.log(palindromCheck("son")); // false
+// console.log(palindromCheck("dad")); // true
+// console.log(palindromCheck("son")); // false
 
 // TASK M
 
