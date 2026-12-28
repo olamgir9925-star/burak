@@ -10,6 +10,12 @@
   - Error handling    
 */
 
+/**
+ Traditional Api
+ Rest Api
+ GraphQL Api
+ */
+
 // TASK N:
 
 // Shunday function yozing, u string qabul qilsin va string palindrom yani togri oqilganda ham, orqasidan oqilganda ham bir hil oqiladigan soz ekanligini aniqlab boolean qiymat qaytarsin.

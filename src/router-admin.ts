@@ -10,7 +10,7 @@ routerAdmin
 
 routerAdmin
 .get("/signup", restaurantController.getSignup)
-.post("/login/signup", restaurantController.processSignup);
+.post("/signup", restaurantController.processSignup);
 
 /** Product */
 /** User */
