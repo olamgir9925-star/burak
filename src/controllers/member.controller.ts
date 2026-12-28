@@ -3,7 +3,7 @@ import { T } from "../libs/types/common";
 
 // REACT 
 
-const memberController: any T = {};
+const memberController:  T = {};
     
 
 export default memberController;
