@@ -1,5 +1,25 @@
 // MITASK
 
+// TASK P:
+
+// Parametr sifatida yagona object qabul qiladigan function yozing.
+// Qabul qilingan objectni nested array sifatida convert qilib qaytarsin
+
+// MASALAN: objectToArray( {a: 10, b: 20}) return [['a', 10], ['b', 20]]
+
+function objectToArray(obj: { [key: string]: number }): [string, number][] {
+  const result: [string, number][] = [];
+
+  for (const key in obj) {
+    const value = obj[key];
+    result.push([key, value]);
+  }
+
+  return result;
+}
+
+console.log(objectToArray({ a: 10, b: 20 }));
+
 // TASK O:
 
 // Shunday function yozing va u har xil qiymatlardan iborat array qabul qilsin.
