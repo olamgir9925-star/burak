@@ -1,4 +1,4 @@
-export enum MemberType {
+  export enum MemberType {
   USER = "USER",
   RESTAURANT = "RESTAURANT",
 }
