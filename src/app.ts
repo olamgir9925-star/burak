@@ -15,7 +15,7 @@ app.use(morgan(MORGAN_FORMAT));  // Logging jarayonini tashkillaydi
 /** 2- Sessions */
 
 /** 3- Views */
-app.set("view", path.join(__dirname, "views")); // Backendda BSSR yani frontedni qurb beradi 
+app.set("views", path.join(__dirname, "views")); // Backendda BSSR yani frontedni qurb beradi 
 app.set("view engine", "ejs");
 /** 4- Routers */
 app.use("/admin", routerAdmin)  // EJS Adminga hizmat qiladi 

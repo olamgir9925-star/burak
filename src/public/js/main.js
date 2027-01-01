@@ -1,0 +1,1 @@
+console.log("FRONTD JAVASCRIPT START")
