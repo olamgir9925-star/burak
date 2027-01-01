@@ -15,6 +15,7 @@ export enum Message {
     CREATE_FAILD = "Create is faild",
     UPDATE_FAILD = "Update is faild",
 
+      
     USED_NICK_PHONE = "You are inserting already ussed nick or phone!",
     NO_MEMBER_NICK = "No member with that member nickName!",
     WRONG_PASSWORD = "Wrong password, please try again!"
@@ -23,6 +24,11 @@ export enum Message {
 class Errors extends Error {
     public code: HttpCode;
     public message:  Message;
+
+    static standart = {
+        code: HttpCode.INTERNAL_SERVER_ERROR,
+        message: Message,
+    };
 
     constructor(statusCode: HttpCode, statusMessage: Message) {
         super();

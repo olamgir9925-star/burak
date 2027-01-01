@@ -7,18 +7,18 @@
 
 // MASALAN: objectToArray( {a: 10, b: 20}) return [['a', 10], ['b', 20]]
 
-function objectToArray(obj: { [key: string]: number }): [string, number][] {
-  const result: [string, number][] = [];
+// function objectToArray(obj: { [key: string]: number }): [string, number][] {
+//   const result: [string, number][] = [];
 
-  for (const key in obj) {
-    const value = obj[key];
-    result.push([key, value]);
-  }
+//   for (const key in obj) {
+//     const value = obj[key];
+//     result.push([key, value]);
+//   }
 
-  return result;
-}
+//   return result;
+// }
 
-console.log(objectToArray({ a: 10, b: 20 }));
+// console.log(objectToArray({ a: 10, b: 20 }));
 
 // TASK O:
 
@@ -54,8 +54,13 @@ console.log(objectToArray({ a: 10, b: 20 }));
  Rest Api
  GraphQL Api
  */
+ 
+/**
+ * Traditional FD => BSSR  (Adminka) => EJS
+ * Modern FD      => SPA (User) => REACT 
+ */
 
-// TASK N:
+ // TASK N:
 
 // Shunday function yozing, u string qabul qilsin va string palindrom yani togri oqilganda ham, orqasidan oqilganda ham bir hil oqiladigan soz ekanligini aniqlab boolean qiymat qaytarsin.
 

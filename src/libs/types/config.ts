@@ -1,1 +1,2 @@
-export const MORGAN_FORMAT = `:method :url :response-time [:status] \n`;
+export const MORGAN_FORMAT = `:method :url :response-time [:status] \n`;  // morgan format serverga chiqqan kirgan va API qancha vaqt ishga tushganini hisoblab  beradi
+// method- GET, Url-admin, response time- kirish vaqti
