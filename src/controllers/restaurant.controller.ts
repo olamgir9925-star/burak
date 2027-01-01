@@ -4,12 +4,12 @@ import MemberService from "../models/Member.service";
 import { LoginInput, MemberInput } from "../libs/types/member";
 import { MemberType } from "../libs/types/enums/memberenum";
 
-const memberService = new MemberService(); // member service modeldan yangi object hosil qilyabmiz 
+const memberService = new MemberService(); // member service modeldan yangi object hosil qilyabmiz
 
 const restaurantController = {} as T;
 
-// DEFINE 
-/** restaurantcontroller-object  goHome-method req va res bu parametr 
+// DEFINE
+/** restaurantcontroller-object  goHome-method req va res bu parametr
  * va tandartlarimzga kura try hamda catch*/
 restaurantController.goHome = (req: Request, res: Response) => {
   try {
@@ -38,18 +38,19 @@ restaurantController.getSignup = ((req: Request, res: Response) => {
     res.render("signup");
   } catch (err) {
     console.log("Error, getSignup:", err);
-  }                                                                                                                                                                                                                                                      
+  }
 }) as unknown as typeof restaurantController.getSignup;
 
 restaurantController.processSignup = async (req: Request, res: Response) => {
   try {
     console.log("processSignup");
     console.log("body:", req.body);
-    const newMember: MemberInput = req.body,
-    result = await memberService.signup(newMember);
+    const newMember: MemberInput = req.body;
+    newMember.memberType = MemberType.RESTAURANT;
+    const result = await memberService.signup(newMember);
     // TODO sessions authcation
     res.send(result);
- } catch (err) {
+  } catch (err) {
     console.log("Error, processSignup  :", err);
     res.send(err);
   }
@@ -59,8 +60,8 @@ restaurantController.processLogin = async (req: Request, res: Response) => {
   try {
     console.log("processLogin");
     console.log("body:", req.body);
-    const input: LoginInput = req.body,
-    result = await memberService.processLogin(input); // Call 
+    const input: LoginInput = req.body;
+    const result = await memberService.Login(input); // Call
     // TODO sessions authcation
 
     res.send(result);
@@ -69,6 +70,5 @@ restaurantController.processLogin = async (req: Request, res: Response) => {
     res.send(err);
   }
 };
-
 
 export default restaurantController;
